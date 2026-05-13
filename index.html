@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background-color:#f5f7fa;
+      color:#333;
+    }
+
+    /* Header */
+    header{
+      background-color:#2563eb;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      margin-bottom:10px;
+    }
+
+    /* Navigation */
+    nav{
+      background-color:#1e293b;
+      padding:12px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-size:18px;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    /* Main Section */
+    .main{
+      display:flex;
+      justify-content:space-around;
+      align-items:center;
+      flex-wrap:wrap;
+      padding:40px 20px;
+    }
+
+    .text{
+      max-width:500px;
+    }
+
+    .text h2{
+      font-size:35px;
+      margin-bottom:15px;
+      color:#2563eb;
+    }
+
+    .text p{
+      font-size:18px;
+      line-height:1.6;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      background-color:#2563eb;
+      color:white;
+      padding:12px 20px;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background-color:#1d4ed8;
+    }
+
+    /* Card Section */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+      padding:20px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 4px 8px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h3{
+      color:#2563eb;
+      margin-bottom:10px;
+    }
+
+    /* Footer */
+    footer{
+      background-color:#1e293b;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:20px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+
+      .main{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .text h2{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Portfolio Website</h1>
+    <p>Simple Responsive Website using HTML & CSS</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Skills</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Main Section -->
+  <section class="main">
+
+    <div class="text">
+      <h2>Hello, I'm Rahul</h2>
+
+      <p>
+        I am an MCA student and web developer.
+        I enjoy creating responsive and attractive websites
+        using HTML, CSS, JavaScript and React.
+      </p>
+
+      <a href="#" class="btn">Learn More</a>
+    </div>
+
+    <div>
+      <img 
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" 
+        alt="profile"
+        width="250">
+    </div>
+
+  </section>
+
+  <!-- Cards Section -->
+  <section class="cards">
+
+    <div class="card">
+      <h3>HTML5</h3>
+      <p>
+        HTML5 is used to create the structure of web pages.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>CSS3</h3>
+      <p>
+        CSS3 is used for styling and responsive design.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>
+        JavaScript makes websites interactive and dynamic.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Student Portfolio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
